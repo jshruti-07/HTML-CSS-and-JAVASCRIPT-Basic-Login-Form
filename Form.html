@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Form</title>
+</head>
+<style>
+    body{
+        background-image: url(https://wallpapers.com/images/hd/pubg-thumbnail-helmet-guy-with-guns-9wocj3erkzsp3a26.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+
+    }
+    div{
+        
+        border-radius: 3px solid black;
+        background-color: rgb(3, 3, 3, 0.5);
+        width: 40%;
+        box-shadow: 10px 10px 10px black;
+        margin-top: 6%;
+        margin-left: 3%;
+        font-size: medium;
+        color: rgb(129, 193, 193);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    ::placeholder{
+        color: black;
+        font-size: small;
+        font-style: italic;
+        color: rgb(129, 193, 193);
+        padding-left: 35%;
+
+    }
+    input{
+        background-color: black;
+        width: 300px;
+        height: 40px;
+        border: 3px solid rgb(57, 57, 57);
+        border-radius: 30px;
+        font-size: medium;
+        color: rgb(129, 193, 193);
+    }
+    button{
+        width: 150px;
+        height: 40px;
+        border: rgb(56, 54, 54) 3px solid;
+        border-radius: 30px;
+        background-color: black;
+        color: rgb(129, 193, 193);
+        font-size: large;
+    }
+    td{
+        padding-bottom: 5px;
+        padding-left: 30px;
+        
+    }
+</style>
+<body>
+    <div>
+        <h1>Login Here</h1>
+        <form>
+            <table>
+                <tr>
+                    <td><label for="na">Name:</label></td>
+                    <td><input type="text" placeholder="Enter name here" id="na"></td>
+                </tr>
+                <tr>
+                    <td><label for="nu">Number:</label></td>
+                    <td><input type="number" placeholder="Enter number here" id="nu"></td>
+                </tr>
+                <tr>
+                    <td><label for="em">Email:</label></td>
+                    <td><input type="email" placeholder="Enter email here" id="em"></td>
+                </tr>
+                <tr>
+                    <td><label for="pa">Password:</label></td>
+                    <td><input type="password" placeholder="Enter password here" id="pa"></td>
+                </tr>
+                <tr>
+                    <td><button>Login</button></td>
+                    <td></td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
